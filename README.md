@@ -140,7 +140,7 @@ Building scalable **full-stack systems**, **cloud-native backends**, and **mobil
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Jeimy-Jhair/Jeimy-Jhair/output/snake.svg" alt="GitHub Contribution Snake" style="max-width: 100%; border-radius: 8px; border: 1px solid #1e3a5f; background: #050b14;" />
+  <img src="https://raw.githubusercontent.com/Jeimy-Jhair/Jeimy-Jhair/output/dist/snake.svg" alt="GitHub Contribution Snake" style="max-width: 100%; border-radius: 8px; border: 1px solid #1e3a5f; background: #050b14;" />
 </div>
 
 ---
