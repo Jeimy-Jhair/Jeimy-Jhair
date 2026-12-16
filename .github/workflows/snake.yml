@@ -13,11 +13,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout repository (output branch)
+      - name: Checkout repository (main branch)
         uses: actions/checkout@v4
         with:
-          ref: output
-          persist-credentials: false
+          ref: master
+          fetch-depth: 0
+
+      - name: Create output branch if not exists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --heads origin output | grep -q output; then
+            echo "output branch exists, checking out"
+            git checkout output
+          else
+            echo "output branch doesn't exist, creating"
+            git checkout --orphan output
+            git rm -rf .
+            git commit --allow-empty -m "Initial empty commit for output branch"
+            git push origin output
+          fi
 
       - name: Generate Snake SVG
         uses: Platane/snk@v3
