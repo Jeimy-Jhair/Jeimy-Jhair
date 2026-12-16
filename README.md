@@ -69,34 +69,6 @@ Building **full-stack applications**, **mobile apps**, and **backend systems** w
 
 <div style="background: #0d1829; border: 1px solid #1e3a5f; border-radius: 12px; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(0,229,255,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
 
-### 🔧 SMEA - Mantenimiento Automotriz <span style="background:#38bdf8;color:#050b14;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;margin-left:8px;">[Collaborator]</span>
-
-**Automotive maintenance system** for SERTES: preventive/corrective workflows, asset tracking, reporting engine, CI/CD pipeline.
-
-**My contribution:** Implemented HU-11/12/13 → report statistics dashboard, keyword search with full-text indexing, self-report withdrawal logic; Spring Boot + Docker + Jenkinsfile + Maven multi-module, PostgreSQL, REST API design.
-
-**Stack:** `Java` `Spring Boot` `PostgreSQL` `Docker` `Jenkins` `Maven` `JUnit` `REST API`
-
-[![Repo](https://img.shields.io/badge/View_Repo-00e5ff?style=flat-square&logo=github&logoColor=050b14)](https://github.com/JoelAlexanderProg/GR05_1BPR1_622_26B)
-
-</div>
-
-<div style="background: #0d1829; border: 1px solid #1e3a5f; border-radius: 12px; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(0,229,255,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
-
-### 🛡️ Mantenimiento Preventivo EPN <span style="background:#38bdf8;color:#050b14;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;margin-left:8px;">[Collaborator]</span>
-
-**NestJS backend** for preventive maintenance: strict DTO validation, health checks, global exception filter, e2e tests, Docker-ready.
-
-**My contribution:** Hardened preventive module → `class-validator` DTOs, ISO date enforcement, payload limits, real DB health check, nullable entities with indexes, global exception filter, e2e test suite (Jest + Supertest), Dockerfile + docker-compose.
-
-**Stack:** `TypeScript` `NestJS` `PostgreSQL` `TypeORM` `class-validator` `Jest` `Docker` `Docker Compose`
-
-[![Repo](https://img.shields.io/badge/View_Repo-00e5ff?style=flat-square&logo=github&logoColor=050b14)](https://github.com/TheJhonatan144/EGUEZ-SARZOSA-VICENTE-ADRIAN-constswgr2)
-
-</div>
-
-<div style="background: #0d1829; border: 1px solid #1e3a5f; border-radius: 12px; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(0,229,255,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
-
 ### 🗄️ Prototipo Bases de Datos <span style="background:#00e5ff;color:#050b14;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;margin-left:8px;">[Owner]</span>
 
 **Database prototype** demonstrating horizontal/vertical partitioning, mixed fragmentation strategies, and CRUD over distributed views.
@@ -106,18 +78,6 @@ Building **full-stack applications**, **mobile apps**, and **backend systems** w
 **Stack:** `TypeScript` `Node.js` `Express` `PostgreSQL` `Vite` `Vitest` `SQL Partitioning`
 
 [![Repo](https://img.shields.io/badge/View_Repo-00e5ff?style=flat-square&logo=github&logoColor=050b14)](https://github.com/Jeimy-Jhair/Prototipo-Bases-de-datos)
-
-</div>
-
-<div style="background: #0d1829; border: 1px solid #1e3a5f; border-radius: 12px; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(0,229,255,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
-
-### 📋 Plantilla Proyecto (Private) <span style="background:#f59e0b;color:#050b14;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;margin-left:8px;">[Owner] [Private Repo]</span>
-
-**Enterprise-grade project starter template** codifying Git workflow, conventional commits, issue templates, Kanban, QA checklists, AI-assisted development context, and assistant onboarding docs.
-
-**My contribution:** Authored full template → `AGENTS.md`/`CLAUDE.md` for AI assistants, `CONTRIBUTING.md` with PR rules, Git hooks (Husky), commitlint, issue/PR templates, Kanban board structure, QA checklist, security policy, dependabot config.
-
-**Stack:** `Markdown` `Git Hooks` `Husky` `commitlint` `GitHub Actions` `Dependabot` `Security Policy`
 
 </div>
 
@@ -141,10 +101,4 @@ Building **full-stack applications**, **mobile apps**, and **backend systems** w
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Jeimy-Jhair/Jeimy-Jhair/output/dist/snake.svg" alt="GitHub Contribution Snake" style="max-width: 100%; border-radius: 8px; border: 1px solid #1e3a5f; background: #050b14;" />
-</div>
-
----
-
-<div align="center" style="margin-top: 32px; padding-top: 16px; border-top: 1px solid #1e3a5f; color: #64748b; font-size: 14px;">
-  Crafted with 💙 by Jeimy Sánchez • Last updated: 2026-12-16
 </div>
