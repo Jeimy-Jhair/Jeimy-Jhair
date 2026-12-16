@@ -1,4 +1,4 @@
-![Header Banner](assets/header.svg)
+![Header Banner](assets/header.svg?v=3)
 
 ---
 
