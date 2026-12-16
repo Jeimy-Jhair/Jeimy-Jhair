@@ -2,12 +2,12 @@
 
 ---
 
-## 👋 Senior Software Engineer
+## 👋 Software Engineering Student
 
-Building scalable **full-stack systems**, **cloud-native backends**, and **mobile apps** with clean architecture.  
-8+ projects shipped across fintech, agritech, edtech, and restaurant SaaS — from solo MVPs to team-delivered platforms.
+Building **full-stack applications**, **mobile apps**, and **backend systems** with focus on clean code and scalable architecture.  
+6+ projects across fintech, agritech, edtech, and restaurant SaaS — from academic team projects to personal MVPs.
 
-> **Stack Highlights:** Java/Spring Boot · React/TypeScript · Node.js · Kotlin/Jetpack Compose · SQL Server/PostgreSQL/MongoDB · Firebase · Docker/CI-CD · AWS/GCP basics
+> **Stack Highlights:** Java/Spring Boot · React/TypeScript · Node.js · Kotlin/Jetpack Compose · SQL Server/PostgreSQL/MongoDB · Firebase · Docker/CI-CD · Git/Jenkins
 
 ---
 
